@@ -1,0 +1,6 @@
+transformer_lens
+google-generativeai
+cerebras_cloud_sdk
+torch
+numpy
+python-dotenv
